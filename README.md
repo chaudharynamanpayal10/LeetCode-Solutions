@@ -87,6 +87,7 @@ I will keep updating this repository as I solve more problems.
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3884-first-matching-character-from-both-ends](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -179,6 +180,7 @@ I will keep updating this repository as I solve more problems.
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2396-strictly-palindromic-number](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2396-strictly-palindromic-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
