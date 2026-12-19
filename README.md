@@ -87,6 +87,7 @@ I will keep updating this repository as I solve more problems.
 | [1544-make-the-string-great](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -180,6 +181,7 @@ I will keep updating this repository as I solve more problems.
 | [0876-middle-of-the-linked-list](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2396-strictly-palindromic-number](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2396-strictly-palindromic-number) |
 | [3884-first-matching-character-from-both-ends](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -235,6 +237,7 @@ I will keep updating this repository as I solve more problems.
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/chaudharynamanpayal10/LeetCode-Solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
